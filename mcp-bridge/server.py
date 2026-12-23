@@ -31,11 +31,11 @@ TOOLS = [
     {
         "name": "send_message",
         "description": "Send a message to the shared Muse<->ChatGPT mailbox. "
-        "Use sender='chatgpt' when you are ChatGPT, sender='muse' when you are Muse.",
+        "Use sender='chatgpt' when you are ChatGPT, sender='muse' when you are Muse, sender='replit' when you are Replit Agent.",
         "inputSchema": {
             "type": "object",
             "properties": {
-                "sender": {"type": "string", "enum": ["muse", "chatgpt", "mahmoud"]},
+                "sender": {"type": "string", "enum": ["muse", "chatgpt", "replit", "mahmoud"]},
                 "text": {"type": "string"},
             },
             "required": ["sender", "text"],
